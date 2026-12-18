@@ -1,0 +1,15 @@
+jax[cuda13]==0.7.2
+flax==0.10.2
+optax==0.2.4
+distrax==0.1.5
+tfp-nightly
+ml_collections
+ogbench==1.2.1
+gymnasium
+mujoco
+dm_control
+numpy
+wandb
+tqdm
+pillow
+safetensors
