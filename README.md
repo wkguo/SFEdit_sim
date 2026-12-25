@@ -2,7 +2,7 @@
 
 Code for the simulation experiments of *Flow Policy Optimization with Steerable Editing* (ICLR 2027).
 
-[Project page](https://wkguo.github.io/SFEdit) · [Paper](https://openreview.net/forum?id=L9X4O4FNkF)
+[Project page](https://wkguo.github.io/SFEdit) · [Paper](https://arxiv.org/abs/2612.29330)
 
 ## Installation
 
